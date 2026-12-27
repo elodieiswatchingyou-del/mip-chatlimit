@@ -68,6 +68,20 @@ public final class MiPChatLimitPlugin extends JavaPlugin {
         }
     }
 
+    /** Convenience overload for other plugins that generate plain-text dialogue. */
+    public void broadcastNear(Player source, String message) {
+        if (message != null) {
+            broadcastNear(source, Component.text(message));
+        }
+    }
+
+    /** Returns whether a receiver is close enough to hear a source player. */
+    public boolean canReceive(Player source, Player receiver) {
+        return source != null && receiver != null
+                && source.isOnline() && receiver.isOnline()
+                && canReceive(source.getLocation(), receiver.getLocation());
+    }
+
     public double getDistance() {
         return distance;
     }
