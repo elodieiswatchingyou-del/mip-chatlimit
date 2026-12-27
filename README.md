@@ -26,11 +26,11 @@ The default range is 100 blocks. Change the value and run `/chatlimit reload`.
 
 ## Installation
 
-1. Build the project with Gradle.
-2. Put `MiP-ChatLimit-1.0.0.jar` in the server's `plugins` folder.
+1. Download the latest **MiP-ChatLimit** artifact from the repository's [Actions](https://github.com/elodieiswatchingyou-del/mip-chatlimit/actions) page.
+2. Extract the ZIP and put the JAR in the server's `plugins` folder.
 3. Restart the server.
 
-For MiP-Lore dialogue distance limiting, also update MiP-Lore to the version with MiP-ChatLimit integration. Install both plugins; no extra setup is needed.
+For MiP-Lore dialogue distance limiting, also install the updated [MiP-Lore](https://github.com/elodieiswatchingyou-del/mip-lore) plugin. No extra setup is needed.
 
 ## Commands
 
