@@ -71,4 +71,8 @@ public final class MiPChatLimitPlugin extends JavaPlugin {
     public double getDistance() {
         return distance;
     }
+
+    public double getDistanceSquared() {
+        return distanceSquared;
+    }
 }
