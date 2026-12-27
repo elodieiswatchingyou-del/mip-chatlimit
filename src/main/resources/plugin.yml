@@ -1,0 +1,17 @@
+name: MiP-ChatLimit
+version: 1.0.0
+main: com.enigma.chatlimit.MiPChatLimitPlugin
+api-version: '1.21'
+description: Limits player chat and MiP-Lore dialogue to nearby players.
+author: Enigma
+
+commands:
+  chatlimit:
+    description: Reload MiP-ChatLimit configuration.
+    usage: /chatlimit reload
+    permission: mipchatlimit.admin
+
+permissions:
+  mipchatlimit.admin:
+    description: Allows reloading MiP-ChatLimit.
+    default: op
