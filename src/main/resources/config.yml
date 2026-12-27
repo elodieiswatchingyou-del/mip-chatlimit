@@ -1,0 +1,3 @@
+# Maximum distance in blocks for chat visibility.
+# Players in another world will never receive the message.
+distance: 100
